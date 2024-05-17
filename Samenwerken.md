@@ -8,7 +8,8 @@ _**Wat moet er nog gedaan worden?**_
 * Wat we hebben gemaakt samen brengen.
 * We moeten elkaars dingen beter reviewen aan de hand van issues.
 * Dashboard moet worden uitgebreid.
-* 
 
 
 _**Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**_
+Samenwerking gaat prima, als iemand vragen heeft of iets wordt het aan elkaar gevraagd, en gelijk op geantwoord. Dit is te zien op Teams. 
+Het is daarnaast nog te vroeg om te kijken naar de samenwerking, omdat we nog weinig qua code samen hebben gewerkt. Tot nu toe gaat het gewoon goed. 
