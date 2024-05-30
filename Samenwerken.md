@@ -13,3 +13,18 @@ _**Wat moet er nog gedaan worden?**_
 _**Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**_
 Samenwerking gaat prima, als iemand vragen heeft of iets wordt het aan elkaar gevraagd, en gelijk op geantwoord. Dit is te zien op Teams. 
 Het is daarnaast nog te vroeg om te kijken naar de samenwerking, omdat we nog weinig qua code samen hebben gewerkt. Tot nu toe gaat het gewoon goed. 
+
+## Kampvuur sessie
+### Tristan
+### Seijno
+*Samenwerking*: Werken met dit team was niet vlekkeloos maar ook niet verkeerd, taken afspreken ging goed, om hulp vragen als je ergens vastloopt zit nog verbetering in. Ook hadden we vaker moeten checken waar iedereen was om de planning bij te werken.
+
+*tip voor Tristan*: Trek aan de bel als iets onduidelijk is/niet lukt, soms om extra uitleg vragen is niet verkeerd.
+*top voor Tristan*: Je werkt hard, je komt vaak met opgeleverd werk en probeerde het zo goed mogelijk aan te passen met onze feedback.
+
+*Tip voor Yassir*: Je kan nog werken aan je aanwezigheid, soms mis je belangrijke dingen zoals plannen omdat je later op school komt.
+*Top voor Yassir*: Jouw code vaardigheid is echt een stuk hoger als die van derest in het team, als je de motivatie hebt kan je letterlijk alles.
+
+*Tip voor mezelf: Ik moet meer motivatie krijgen voor de opdrachten. Ook zou ik graag meer willen experimenteren met nieuwe dingen (UI, Animaties)
+
+### Yassir
