@@ -16,6 +16,14 @@ Het is daarnaast nog te vroeg om te kijken naar de samenwerking, omdat we nog we
 
 ## Kampvuur sessie
 ### Tristan
+*Samenwerking*: Werken met dit team was niet vlekkeloos vlekkeloos verlopen, maar was ook niet verkeerd. Taken maken en verdelen ging goed, om hulp/feedback vragen ging ook goed. Qua check-ins hadden we vaker een stand-up meeting moeten doen om te zien waar iedereen stond.
+
+**Tip voor Seijno**: Vaker check-ins doen om te zien waar iedereen staat. Nu was het een hele wirwar van wat iedereen deed.
+**Top voor Seijno**: goede communicatie binnen het team, zowel fysiek als op teams.
+
+**Tip voor Yassir**: Probeer op tijd te komen voor samenwerken. Nu leek het grotendeels dat je absent was voor het werk
+**Top voor Yassir**: Mooi werk gemaakt, goede communicatie via Teams.
+
 ### Seijno
 *Samenwerking*: Werken met dit team was niet vlekkeloos maar ook niet verkeerd, taken afspreken ging goed, om hulp vragen als je ergens vastloopt zit nog verbetering in. Ook hadden we vaker moeten checken waar iedereen was om de planning bij te werken.
 
